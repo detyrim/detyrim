@@ -2,6 +2,8 @@
 
 I track my days and my training, and I keep a journal. A record isn't much use if I never look at it again, so I build small tools that put mine back to use.
 
+I tend to build first and find out what's wrong by using it. Some of these tools exist because the first version was wrong.
+
 They are parts of KANG, a personal AI coach I started in June 2026. [How KANG works](https://github.com/detyrim/kang-coach/blob/main/docs/how-it-works.md) shows how they fit together, and what I changed my mind about along the way.
 
 | | Project | What it does |
